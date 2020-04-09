@@ -23,8 +23,7 @@ What time does this project need completed by?
 -Will be covered in Martha's DB Design Wiki (wiki or something of Martha's choosing)
 
 4) What layers do you want on by default?
--Land Ownership
--Mining Districts
+-ask Stefan
 
 5) What kind of search functionality do you need (if any)?
 -ask Stefan
