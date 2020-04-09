@@ -1,0 +1,24 @@
+<h2><b>Take a look at <a href="https://geology.utah.gov/apps/qfaults/index.html" target="_blank"> qFaults' "About Panel"</a> for a good template for the following items)</b>:</h2>
+<b>1) About Application (required):</b>
+<p align="justify">FORGE Overview
+The goal of the Utah FORGE project is to enable cutting-edge research and drilling and technology testing, as well as to allow scientists to identify a replicable, commercial pathway to EGS. In addition to the site itself, the FORGE effort will include a robust instrumentation, data collection, and data dissemination component to capture and share data and activities occurring at FORGE in real time. The innovative research, coupled with an equally-innovative collaboration and management platform, is truly a first of its kind endeavor. 
+
+Geologic Map Overview
+As part of the Utah FORGE project, new geologic mapping of unconsolidated basin fill was combined with bedrock mapping of the central Mineral Mountains to create a 1:24,000 scale geologic map that covers ~ 700 km2 adjoining the Utah FORGE site. The resulting geologic map provides basic constraints that include the Quaternary history of surface faulting and the distribution and character of bedrock lithologies and structural elements that are analogous to the FORGE reservoir rocks. Unconsolidated deposits in the map area consist primarily of west-sloping alluvial-fan deposits sourced from the Mineral Mountains and adjoining lacustrine deposits along the valley floor west of the FORGE site. A unique boulder-rich alluvial fan deposit is the oldest unconsolidated unit and likely represents debris shed from the Mineral Mountains in Miocene to Pliocene time.  Relatively fine-grained middle Pleistocene- to recent-age alluvial-fan deposits underlie the FORGE site. South of the FORGE site, north-south trending fault scarps of the Mineral Mountain West fault cut upper Pleistocene-age alluvial fans. Based on the new mapping there is no evidence of Holocene offset along the Mineral Mountains West fault. Morphologically unique fault scarps associated with the Opal Mound fault and NM fault also lack evidence of Holocene faulting, and offset across these structures may be related to geothermal or volcanic processes. The bedrock of the central Mineral Mountains is dominated by an Oligocene- to Miocene-age batholith emplaced in Precambrian metamorphic rocks. Most exposed rocks consist of a variety of granitoid intrusives and fewer exposures of related diorites and adjoining gneiss, schist, and quartzite. These rocks are intruded by late-stage dikes that range from felsic to mafic in composition. Quaternary rhyolite and tuff, consisting of high-standing domes and drainage-filling flows, occur across the central Mineral Mountains.
+
+<img src="https://i.imgur.com/wctF5Dcg.png">
+
+Bedrock lithologic column for the central Mineral Mountains. Map unit designations match those of the geologic map.
+
+
+<b>2) Related Information (e.g. links)</b>
+
+<b>3) Database Contents (optional – also can be in own panel)</b>
+
+<b>4) Background & Acknowledgments (optional – also can be in own panel)</b>
+
+<b>5) Contacts (required – also can be in own panel)</b>
+
+<b>6) Disclaimer (also can be in own panel)</b>
+
+<b>7) Application Instructions</b>
