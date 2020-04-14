@@ -7,12 +7,14 @@
 
 # 2. Schema
  
-Database schema is documented here (python-generated) - https://github.com/UGS-GIO/forgeApp/tree/master/data-schema
+Database schema is documented here (python-generated feature classes, tables, and relationships) - https://github.com/UGS-GIO/forgeApp/tree/master/data-schema
  
 Feature classes and application-specific Fields to Search described here - 
 https://github.com/UGS-GIO/forgeApp/blob/master/data-schema/FORGE%20webmap%20-%20New%20webmap.csv
 
 https://docs.google.com/spreadsheets/d/1L08-Q6R9zkxUgdXK01s0BNM2TKx4Bw5O1NTjV2ONSZQ/edit#gid=0
+
+Domains - none existing in the database currently
  
 # 3. Permissions 
 
