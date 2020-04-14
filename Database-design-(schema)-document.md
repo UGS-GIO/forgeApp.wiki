@@ -20,7 +20,7 @@ Domains - none existing in the database currently
 # 3. Permissions 
 
 Editing version: Stefan Kirby (and anyone with access to the location it is stored)
-<br>Final sde version: Martha Jensen and Marshall Robinson
+<br>Final SDE version: Martha Jensen and Marshall Robinson
 <br>AGOL and ArcGIS Server: Public version for web application consumption
 
 # 4. Workflow
