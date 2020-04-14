@@ -26,7 +26,7 @@ What time does this project need completed by?
 -ask Stefan
 
 5) What kind of search functionality do you need (if any)?
--ask Stefan
+-ask Stefan I will look at it
 
 6) Please outline any other functionality you require in this document:
 -Charts of selected points
