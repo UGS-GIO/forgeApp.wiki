@@ -1,7 +1,7 @@
 Purpose: Build 2d and 3d modeling application of the FORGE project
 
 
-**Geologic layers map service ** (ArcGIS Server -the geology is cached and the database is registered with the Server):
+**Geologic layers map service** (ArcGIS Server -the geology is cached and the database is registered with the Server):
 https://webmaps.geology.utah.gov/arcgis/rest/services/Energy_Mineral/ForgeGeology_SDE/MapServer
 
 **Forge layers feature service**:
