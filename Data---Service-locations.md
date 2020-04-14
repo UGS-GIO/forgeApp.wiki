@@ -1,4 +1,3 @@
-Purpose: Build 2d and 3d modeling application of the FORGE project
 
 
 **Geologic layers map service** (ArcGIS Server -the geology is cached and the database is registered with the Server):
