@@ -17,7 +17,7 @@ https://docs.google.com/spreadsheets/d/1L08-Q6R9zkxUgdXK01s0BNM2TKx4Bw5O1NTjV2ON
 # 3. Permissions 
 
 Editing version: Stefan Kirby (and anyone with access to the location it is stored)
-Final sde version: Martha Jensen and Marshall Robinson
+<br>Final sde version: Martha Jensen and Marshall Robinson<br\>
 AGOL and ArcGIS Server: Public version for web application consumption
 
 # 4. Workflow
