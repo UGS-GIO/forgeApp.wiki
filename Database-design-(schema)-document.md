@@ -26,7 +26,7 @@ Editing version: Stefan Kirby (and anyone with access to the location it is stor
 The data manager created a replicated version of the final database. The replicated version is called the editing version. 
 Data editors will edit and review the **Forge_sde.gd**b (editing version on U drive). Once they/he is finished, they will let the data manager know the data needs to be synchronized with the final version. 
 Edits will be synchronized with the final version.
-The data manager will then overwrite the feature services and map servers on AGOL and ArcGIS Server (the database is register with the Server), respectively. 
+The data manager will then overwrite the feature services and map servers on AGOL and ArcGIS Server (the geology is cached and the database is registered with the Server), respectively. 
  
  
 # 5. Update schedule
