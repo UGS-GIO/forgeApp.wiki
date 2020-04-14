@@ -1,4 +1,4 @@
- 
+ <p>
 # 1. Database Name
   
 **Forge_sde.gdb** - _Editing_ Version  (replica of Forge datasets in Energy_Min SDE) "U:\UGSSharedResources\FORGEwebmap\real_FORGE_webmap_update\SDE_webmap_March2020\FORGE_webmap.aprx"
@@ -17,8 +17,8 @@ https://docs.google.com/spreadsheets/d/1L08-Q6R9zkxUgdXK01s0BNM2TKx4Bw5O1NTjV2ON
 # 3. Permissions 
 
 Editing version: Stefan Kirby (and anyone with access to the location it is stored)
-<br>Final sde version: Martha Jensen and Marshall Robinson<br\>
-AGOL and ArcGIS Server: Public version for web application consumption
+<br>Final sde version: Martha Jensen and Marshall Robinson
+<br>AGOL and ArcGIS Server: Public version for web application consumption
 
 # 4. Workflow
 
@@ -36,3 +36,5 @@ Stefan? 4x per year?  Certain months of the year? 2x per year? Fiscal year? As-n
 # 6. Data services
 
 https://github.com/UGS-GIO/forgeApp/wiki/Data---Service-locations
+
+</p>
