@@ -2,6 +2,7 @@
 1. Database Name
   
 Forge_sde.gdb - Editing Version  (replica of Forge datasets in Energy_Min SDE) "U:\UGSSharedResources\FORGEwebmap\real_FORGE_webmap_update\SDE_webmap_March2020\FORGE_webmap.aprx"
+
 Energy_Min SDE - Final Version (web application version) - on nrwugspgressp server
 
 2. Schema
