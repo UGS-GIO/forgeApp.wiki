@@ -8,7 +8,7 @@
 
 # 2. Schema
  
-Database schema is documented [here](https://docs.google.com/spreadsheets/d/13DixQS_I_I5dnWm2FyrD8OnXITvhKgaR/edit#gid=1602484739) This file is a python-generated document of the field names, field types, coordinate systems, and data locations for each feature class, table, and relationship classes.
+Database schema is documented [here](https://docs.google.com/spreadsheets/d/13DixQS_I_I5dnWm2FyrD8OnXITvhKgaR/edit#gid=1602484739). This file is a python-generated document of the field names, field types, coordinate systems, and data locations for each feature class, table, and relationship classes.
  
 Feature classes and application-specific Fields to Search described in this [Google Sheet](https://docs.google.com/spreadsheets/d/1L08-Q6R9zkxUgdXK01s0BNM2TKx4Bw5O1NTjV2ONSZQ/edit#gid=0) 
 
