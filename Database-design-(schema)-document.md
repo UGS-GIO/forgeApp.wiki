@@ -2,7 +2,7 @@
 
 # 1. Database Name
   
-**Forge_sde.gdb** - _Editing_ Version  (replica of Forge datasets in Energy_Min SDE) U drive - shared - forge webmap - real forge webmap update-sde...march2020 (aprx file within)
+**Forge_sde.gdb** - _Editing_ Version  (replica of Forge datasets in Energy_Min SDE) U drive - shared - forge webmap - real forge webmap update-WebApplicationMap_SDE (aprx file within)
 
 **Energy_Min SDE** - _Final_ Version (web application version) - on groundwater server
 
