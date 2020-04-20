@@ -22,14 +22,14 @@ Completion by 9/31/20.  We should have a reviewable app by 7/31/20.
 -Will be covered in Martha's DB Design Wiki (wiki or something of Martha's choosing)
 
 4) What layers do you want on by default?
--ask Stefan
+By default could we the geology with the FORGE area and FORGE Wells.  Could we also include the subsurface Bedrock Surface.
 
 5) What kind of search functionality do you need (if any)?
--ask Stefan I will look at it
+We need to be able search select layers by select fields.  The layers and fields to search are listed in <a href="https://docs.google.com/spreadsheets/d/1L08-Q6R9zkxUgdXK01s0BNM2TKx4Bw5O1NTjV2ONSZQ/edit?ts=5e8f6888#gid=0" target="_blank">Google Sheet</a> 
 
 6) Please outline any other functionality you require in this document:
 -Charts of selected points
--Text and image for tabs
+-Text and images for tabs that would be tied to a given layer group or layer.
 
 <b>Begin creating content for "About Panel" <a href="https://github.com/UGS-GIO/forgeApp/wiki/About-Panel-(for-review)" target="_blank">here</a></b>
 
