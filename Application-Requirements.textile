@@ -2,8 +2,7 @@
 Calcite (UGS's current, full-screen web mapping application user interface)
 
 <b>Project Timing:</b>
-What time does this project need completed by?
--ask Stefan
+Completion by 9/31/20.  We should have a reviewable app by 7/31/20.
 
 <b>Project Charge Code:</b>
 1)What is the charge code?
