@@ -28,8 +28,9 @@ By default could we the geology with the FORGE area and FORGE Wells.  Could we a
 We need to be able search select layers by select fields.  The layers and fields to search are listed in <a href="https://docs.google.com/spreadsheets/d/1L08-Q6R9zkxUgdXK01s0BNM2TKx4Bw5O1NTjV2ONSZQ/edit?ts=5e8f6888#gid=0" target="_blank">Google Sheet</a> 
 
 6) Please outline any other functionality you require in this document:
--Charts of selected points
+-Charts of selected points for the temperature wells.
 -Text and images for tabs that would be tied to a given layer group or layer.
+-Ability to open tabular data for select feature classes shown on <a href="https://docs.google.com/spreadsheets/d/1L08-Q6R9zkxUgdXK01s0BNM2TKx4Bw5O1NTjV2ONSZQ/edit?ts=5e8f6888#gid=0" target="_blank">Google Sheet</a> 
 
 <b>Begin creating content for "About Panel" <a href="https://github.com/UGS-GIO/forgeApp/wiki/About-Panel-(for-review)" target="_blank">here</a></b>
 
