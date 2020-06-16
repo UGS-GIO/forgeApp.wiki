@@ -10,14 +10,20 @@ https://www.google.com/url?q=https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis
 **Forge layers feature service**:
 https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/FORGE_WebmapSDE_View/FeatureServer (Public view)
 
-**Elevation Layer** (10 m raster built from ground surface points): 
+**3D FORGE bedrock Elevation Layer** (10 m raster built from bedrock points): 
 https://tiles.arcgis.com/tiles/ZzrwjTRez6FJiOq4/arcgis/rest/services/ForgeRasterFromTin/ImageServer
 
-**3D TIN extrusion Scene service**:
+**3D FORGE bedrock extrusion Scene service**:
 https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/Bedrock_1mExtrusion/SceneServer (Complete extrusion)
 
 https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/Extrusion_SubsurfaceOnly/SceneServer (Subsurface extrusion only - surface geology erased)
 
+**3D Milford Valley Bedrock ground elevation**
+
+https://tiles.arcgis.com/tiles/ZzrwjTRez6FJiOq4/arcgis/rest/services/p2raster/ImageServer
+
 **Bouger Gravity Anomaly Raster**
-https://webmaps.geology.utah.gov/arcgis/rest/services/Energy_Mineral/Bouger_Gravity_Anomaly/ImageServer 
+scene service https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/p2extrude/SceneServer
+elevation layer https://tiles.arcgis.com/tiles/ZzrwjTRez6FJiOq4/arcgis/rest/services/p2raster/ImageServer
+image service https://webmaps.geology.utah.gov/arcgis/rest/services/Energy_Mineral/Bouger_Gravity_Anomaly/ImageServer 
 
