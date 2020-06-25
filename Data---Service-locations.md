@@ -5,7 +5,7 @@ https://webmaps.geology.utah.gov/arcgis/rest/services/Energy_Mineral/ForgeGeolog
 prj: WGS84 - wkid 4326
 
 * For popups and the table - a no symbology layer of the geologic units
-https://www.google.com/url?q=https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/FORGE_GeoUnits_Blank/FeatureServer/0&sa=D&source=hangouts&ust=1592405394864000&usg=AFQjCNEaRQS4AOzoW9yGFcY6qr7xZGUaFQ
+https://www.google.com/url?q=https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/FORGE_GeoUnits_Blank/FeatureServer/0&sa=D&source=hangouts&ust=1592405394864000&usg=AFQjCNEaRQS4AOzoW9yGFcY6qr7xZGUaFQ   wkid: 26912 (need to change)
 
 
 **Forge layers feature service**:
