@@ -2,10 +2,10 @@
 
 **Geologic layers map service** (ArcGIS Server -the geology is cached and the database is registered with the Server):
 https://webmaps.geology.utah.gov/arcgis/rest/services/Energy_Mineral/ForgeGeology_SDE/MapServer
-prj: WGS84 - wkid 4326
+projection information: WGS84 - wkid 4326
 
 * For popups and the table - a no symbology layer of the geologic units
-https://www.google.com/url?q=https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/FORGE_GeoUnits_Blank/FeatureServer/0&sa=D&source=hangouts&ust=1592405394864000&usg=AFQjCNEaRQS4AOzoW9yGFcY6qr7xZGUaFQ   wkid: 26912 (need to change)
+https://www.google.com/url?q=https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/FORGE_GeoUnits_Blank/FeatureServer/0&sa=D&source=hangouts&ust=1592405394864000&usg=AFQjCNEaRQS4AOzoW9yGFcY6qr7xZGUaFQ  projection information: WGS84 - wkid 4326
 
 
 **Forge layers feature service**:
