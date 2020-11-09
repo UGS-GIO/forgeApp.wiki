@@ -2,6 +2,7 @@
 
 **Geologic layers map service** (ArcGIS Server -the geology is cached and the database is registered with the Server):
 https://webmaps.geology.utah.gov/arcgis/rest/services/Energy_Mineral/ForgeGeology_SDE/MapServer
+
 tiles: https://webmaps.geology.utah.gov/arcgis/rest/services/Energy_Mineral/ForgeGeology_SDE/MapServer
 projection information: WGS84 
 
