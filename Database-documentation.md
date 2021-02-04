@@ -2,7 +2,7 @@
 
 # 1. Database Name
   
-**Forge_sde.gdb** - _Editing_ Version  (replica of Forge datasets in Energy_Min SDE) U drive - shared - forge webmap - real forge webmap update-WebApplicationMap_SDE (aprx file within)
+**version of sde** - _Editing_ Version   - \2021\DataMgmt\FORGE\FORGEWebmaps\FORGEAGOL_MapNEW\FORGEAgol_map\FORGEAgol_map.aprx This map may need to be moved to the server
 
 **Energy_Min SDE** - _Final_ Version (web application version) - on nrwugspgressp
 # 2. Schema
