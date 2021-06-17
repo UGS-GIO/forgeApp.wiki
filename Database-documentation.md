@@ -2,7 +2,7 @@
 
 # 1. Database Name
   
-**version of sde** - _Editing_ Version   - \2021\DataMgmt\FORGE\FORGEWebmaps\FORGEAGOL_MapNEW\FORGEAgol_map\FORGEAgol_map.aprx This map may need to be moved to the server
+**version of sde** - _Editing_ Version   - "G:\My Drive\PROJECTS\FORGE\map\webapp_map\map\map.aprx"
 
 **Energy_Min SDE** - _Final_ Version (web application version) - on nrwugspgressp
 # 2. Schema
@@ -22,15 +22,12 @@ Editing version: Martha Jensen
 
 # 4. Workflow
 
-The data manager created a replicated version of the final database. The replicated version is called the editing version. 
-Data editors will edit and review the **Forge_sde.gd**b (editing version on U drive). Once they/he is finished, they will let the data manager know the data needs to be synchronized with the final version. 
-Edits will be synchronized with the final version.
-The data manager will then overwrite the feature services and map servers on AGOL and ArcGIS Server, respectively. 
+Data provided in github by Stefan Kirby 
  
  
 # 5. Update schedule
  
-Stefan? 4x per year?  Certain months of the year? 2x per year? Fiscal year? As-needed? 
+As needed
 
 
 # 6. Data services
