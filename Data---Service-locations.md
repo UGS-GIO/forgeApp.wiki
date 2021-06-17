@@ -1,20 +1,20 @@
 
 
-**Geologic layers map service** (ArcGIS Server -the geology is cached and the database is registered with the Server):
-https://webmaps.geology.utah.gov/arcgis/rest/services/Energy_Mineral/ForgeGeology_SDE/MapServer
+**Geologic units layers map service** (ArcGIS Server -the geology is cached and the database is registered with the Server):
+https://webmaps.geology.utah.gov/arcgis/rest/services/Energy_Mineral/ForgeAppGeology/MapServer
 
-tiles: https://webmaps.geology.utah.gov/arcgis/rest/services/Energy_Mineral/ForgeGeology_SDE/MapServer
+tiles: https://webmaps.geology.utah.gov/arcgis/rest/services/Energy_Mineral/ForgeAppGeology/MapServer
 projection information: WGS84 
 
 * For popups and the table - a blank symbology layer of the geologic units
-https://www.google.com/url?q=https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/FORGE_GeoUnits_Blank/FeatureServer/0&sa=D&source=hangouts&ust=1592405394864000&usg=AFQjCNEaRQS4AOzoW9yGFcY6qr7xZGUaFQ  
+https://webmaps.geology.utah.gov/arcgis/rest/services/Energy_Mineral/ForgeAppGeology_QueryLayer/FeatureServer/0   
 projection information: WGS84 
 
 * For popups - a blank symbology layer of the qfaults
 https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/FORGE_Faults_Blank_WGS_View/FeatureServer
 
 **Forge layers feature service**:
-https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/FORGE_WebmapSDE_View/FeatureServer (Public view)
+https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/Forge_AGOL_map_View/FeatureServer (Public view)
 projection information: WGS84 
 
 **FORGE subsurface bedrock** (10 m raster built from bedrock points) and the multipatch scene of the bedrock: 
