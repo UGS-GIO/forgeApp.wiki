@@ -58,3 +58,6 @@ https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/FORGE_WebmapSD
 
 (this one is deprecated) https://webmaps.geology.utah.gov/arcgis/rest/services/Energy_Mineral/Bouger_Gravity_Anomaly/ImageServer
 
+
+Hosting sheet for all web services: https://docs.google.com/spreadsheets/d/1wUHwEURAzkiZkNzAP7tpJV--kuqG7kLSQHkfXwlPwgA/edit?usp=sharing
+
