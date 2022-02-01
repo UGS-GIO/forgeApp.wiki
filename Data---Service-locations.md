@@ -1,4 +1,5 @@
 
+ArcGIS Server components
 
 **Geologic units layers map service** (ArcGIS Server -the geology is cached and the database is registered with the Server):
 https://webmaps.geology.utah.gov/arcgis/rest/services/Energy_Mineral/ForgeAppGeology/MapServer
@@ -9,6 +10,9 @@ projection information: WGS84
 * For popups and the table - a blank symbology layer of the geologic units
 https://webmaps.geology.utah.gov/arcgis/rest/services/Energy_Mineral/ForgeAppGeology_QueryLayer/FeatureServer/0   
 projection information: WGS84 
+
+
+ArcGIS Online components
 
 * For popups - a blank symbology layer of the qfaults
 https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/FORGE_Faults_Blank_WGS_View/FeatureServer
