@@ -11,6 +11,9 @@ projection information: WGS84
 https://webmaps.geology.utah.gov/arcgis/rest/services/Energy_Mineral/ForgeAppGeology_QueryLayer/FeatureServer/0   
 projection information: WGS84 
 
+**Milford Valley Bedrock**
+image service https://webmaps.geology.utah.gov/arcgis/rest/services/Energy_Mineral/Bouger_Gravity_Anomaly/ImageServer 
+
 
 # ArcGIS Online components
 
@@ -32,7 +35,7 @@ scene service https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/
 
 elevation layer https://tiles.arcgis.com/tiles/ZzrwjTRez6FJiOq4/arcgis/rest/services/p2raster/ImageServer
 
-image service https://webmaps.geology.utah.gov/arcgis/rest/services/Energy_Mineral/Bouger_Gravity_Anomaly/ImageServer 
+
 
 **3D underground wells**
 
